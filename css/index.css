@@ -170,16 +170,24 @@ img {
 form {
   display: flex;
   flex-direction: row;
+  justify-content: center;
+  align-items: end;
   gap: 24px;
-  padding: 24px;
 }
 
 label {
   display: flex;
   flex-direction: column;
   color: var(--white);
+  font-weight: 600;
+  font-size: 14px;
 }
 
+
+
+input::placeholder {
+  color: var(--light-gris);
+}
 .mythos {
   font-size: 32px;
   font-weight: 800;
@@ -197,14 +205,20 @@ label {
   color: #5c55c9;
   font-weight: 700;
   font-size: 14px;
-  padding: 12px 36px;
+  padding: 12px 32px;
   border: none;
   border-radius: 999px;
   cursor: pointer;
+  height: 45px;
+}
+
+.input1 {
+  background-color: var(--white);
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
 }
 @media screen and (width >= 604px) {
-  .header {
-  }
   .logo1 {
     display: flex;
     gap: 10px;
