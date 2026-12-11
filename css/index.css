@@ -216,8 +216,6 @@ hr {
   padding: 10px 22px;
 }
 @media screen and (width >= 604px) {
-  .header {
-  }
   .logo1 {
     display: flex;
     gap: 10px;
